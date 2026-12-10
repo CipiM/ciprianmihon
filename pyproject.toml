@@ -1,0 +1,20 @@
+[project]
+name = "portofoliu-web"
+version = "1.0.0"
+description = "Site-ul de portofoliu al lui Ciprian Mihon (FastAPI + Jinja2, MVC)."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.167.0",
+    "uvicorn[standard]==0.56.0",
+    "jinja2==3.1.6",
+    "python-multipart==0.0.34",
+    "pydantic-settings==2.16.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "httpx2==2.18.1"]
+tools = ["numpy", "pillow", "scipy"]   # only for tools/genereaza_*.py
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
